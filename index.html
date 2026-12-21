@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber-attaque en direct · les vraies attaques de la semaine</title>
+<meta name="description" content="Tableau de bord des vraies cyberattaques de la semaine : rançongiciels, failles exploitées, attaques confirmées, IP malveillantes. Données publiques, mis à jour automatiquement.">
+<meta property="og:title" content="Cyber-attaque en direct · les vraies attaques de la semaine">
+<meta property="og:description" content="Rançongiciels, failles activement exploitées, attaques confirmées : la semaine cyber en une page, à partir de sources publiques.">
+<meta property="og:image" content="https://safaa60.github.io/attaques-en-direct/og-image.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="top">
+    <div class="marque"><span class="live"><i></i>EN DIRECT</span><b>Cyber-attaque en direct</b></div>
+    <div class="top-droite">
+      <label class="sel">Semaine <select id="choixSemaine" aria-label="Choisir la semaine"></select></label>
+    </div>
+  </header>
+
+  <section class="hero">
+    <p class="periode" id="periode">…</p>
+    <h1 id="titre">Chargement des données…</h1>
+    <div class="kpis" id="kpis"></div>
+  </section>
+
+  <section class="bloc carte-bloc">
+    <div class="bloc-tete">
+      <h2>Où ça frappe</h2>
+      <div class="onglets" id="calques">
+        <button data-c="rancon" class="on">Victimes de rançongiciels</button>
+        <button data-c="presse">Attaques confirmées</button>
+        <button data-c="ip">Origine des IP malveillantes</button>
+      </div>
+    </div>
+    <div class="carte-grille">
+      <div class="carte-zone"><canvas id="carte"></canvas><div id="bulle" class="bulle" hidden></div></div>
+      <ol class="classement" id="classement"></ol>
+    </div>
+    <p class="note" id="noteCarte"></p>
+  </section>
+
+  <section class="bloc histoire">
+    <div class="bloc-tete"><h2>L'histoire de la semaine</h2><span class="etiquette" id="histoireAuto"></span></div>
+    <div id="histoire"></div>
+  </section>
+
+  <div class="deux">
+    <section class="bloc">
+      <div class="bloc-tete"><h2>Les groupes les plus actifs</h2><span class="etiquette">victimes publiées</span></div>
+      <div id="groupes" class="barres"></div>
+      <p class="note" id="nouveaux"></p>
+    </section>
+    <section class="bloc">
+      <div class="bloc-tete"><h2>Secteurs visés</h2></div>
+      <div id="secteurs" class="barres"></div>
+    </section>
+  </div>
+
+  <div class="deux">
+    <section class="bloc">
+      <div class="bloc-tete"><h2>Jour par jour</h2><span class="etiquette">nouvelles victimes publiées</span></div>
+      <div id="jours" class="jours"></div>
+    </section>
+    <section class="bloc france">
+      <div class="bloc-tete"><h2>Focus France</h2></div>
+      <div id="france"></div>
+    </section>
+  </div>
+
+  <section class="bloc">
+    <div class="bloc-tete"><h2>Failles activement exploitées</h2><span class="etiquette">ajoutées cette semaine au catalogue CISA KEV</span></div>
+    <div id="editeurs" class="pastilles"></div>
+    <div id="failles" class="failles"></div>
+  </section>
+
+  <section class="bloc">
+    <div class="bloc-tete">
+      <h2>Attaques confirmées publiquement</h2>
+      <label class="sel">Pays <select id="filtrePays"><option value="">tous</option></select></label>
+    </div>
+    <div id="presse" class="presse"></div>
+  </section>
+
+  <div class="deux">
+    <section class="bloc">
+      <div class="bloc-tete"><h2>IP malveillantes</h2><span class="etiquette">signalées par 3 listes noires ou plus</span></div>
+      <div id="ip"></div>
+    </section>
+    <section class="bloc">
+      <div class="bloc-tete"><h2>Serveurs de botnets</h2><span class="etiquette">abuse.ch Feodo Tracker</span></div>
+      <div id="botnets"></div>
+    </section>
+  </div>
+
+  <section class="bloc methodo">
+    <h2>D'où viennent les chiffres</h2>
+    <ul id="sources"></ul>
+    <p><b>À lire avant de partager.</b> Les « victimes de rançongiciels » sont des <i>revendications</i> publiées par les groupes criminels eux-mêmes sur leurs sites de fuite, recensées par ransomware.live : elles ne sont pas toutes vérifiées et certains groupes recyclent d'anciennes fuites. C'est pourquoi ce tableau n'affiche aucun nom de victime revendiquée, seulement des totaux. Les « attaques confirmées » sont, elles, reconnues publiquement (presse, communiqués, autorités). Le pays d'une IP est estimé à partir de la base IPtoASN : une IP « américaine » est souvent un serveur loué dans un cloud, pas un attaquant américain. Aucune donnée n'a été achetée ni téléchargée depuis un site illégal.</p>
+    <p class="petit" id="genere"></p>
+  </section>
+
+  <footer class="pied" id="pied"></footer>
+</div>
+
+<script src="config.js"></script>
+<script src="assets/world.js"></script>
+<script src="data/archives/index.js"></script>
+<script src="data/semaine.js"></script>
+<script src="histoire.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+# Met à jour les données toute seule, gratuitement, sur les serveurs de GitHub.
+# Tous les jours à 6 h (heure de Paris en hiver) : récupère les nouvelles
+# attaques confirmées et recalcule la dernière semaine complète (lundi -> dimanche).
+name: Mise à jour des données
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch: {}   # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maj-donnees
+  cancel-in-progress: false
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecter les données de la semaine
+        env:
+          # Facultatif : clé gratuite abuse.ch (https://auth.abuse.ch/) à ajouter dans
+          # Settings > Secrets and variables > Actions, sous le nom ABUSECH_AUTH_KEY
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+        run: python3 scripts/collecter.py
+      - name: Enregistrer les nouvelles données
+        run: |
+          git config user.name "safaa60"
+          git config user.email "202620175+safaa60@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git commit -m "Données : mise à jour du $(date -u +%Y-%m-%d)"
+            git push
+          fi
