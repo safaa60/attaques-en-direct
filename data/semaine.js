@@ -5,7 +5,7 @@ window.ATTAQUES_DATA["semaine"] = {
   "debut": "2026-12-14",
   "fin": "2026-12-20"
  },
- "genere_le": "2026-12-21T10:57:36+00:00",
+ "genere_le": "2026-12-21T15:16:20+00:00",
  "sources": [
   {
    "nom": "CISA KEV",
@@ -16,7 +16,7 @@ window.ATTAQUES_DATA["semaine"] = {
   {
    "nom": "ransomware.live",
    "ok": true,
-   "n": 2380
+   "n": 2381
   },
   {
    "nom": "ransomware.live (presse)",
@@ -513,7 +513,7 @@ window.ATTAQUES_DATA["semaine"] = {
   ]
  },
  "rancon": {
-  "semaine": 456,
+  "semaine": 455,
   "semaine_prec": 430,
   "sans_pays": 59,
   "par_jour": [
@@ -531,7 +531,7 @@ window.ATTAQUES_DATA["semaine"] = {
    },
    {
     "date": "2026-12-17",
-    "n": 96
+    "n": 95
    },
    {
     "date": "2026-12-18",
@@ -564,12 +564,12 @@ window.ATTAQUES_DATA["semaine"] = {
     "n": 15
    },
    {
-    "cc": "FR",
+    "cc": "BR",
     "n": 13
    },
    {
-    "cc": "BR",
-    "n": 13
+    "cc": "FR",
+    "n": 12
    },
    {
     "cc": "AU",
@@ -741,7 +741,7 @@ window.ATTAQUES_DATA["semaine"] = {
    },
    {
     "nom": "thegentlemen",
-    "n": 31,
+    "n": 30,
     "prec": 44
    },
    {
@@ -828,7 +828,7 @@ window.ATTAQUES_DATA["semaine"] = {
   "par_secteur": [
    {
     "nom": "Services aux entreprises",
-    "n": 75
+    "n": 74
    },
    {
     "nom": "Non précisé",
@@ -876,7 +876,7 @@ window.ATTAQUES_DATA["semaine"] = {
    }
   ],
   "france": {
-   "n": 13,
+   "n": 12,
    "prec": 4,
    "secteurs": [
     {
@@ -900,10 +900,6 @@ window.ATTAQUES_DATA["semaine"] = {
      "n": 1
     },
     {
-     "nom": "Services aux entreprises",
-     "n": 1
-    },
-    {
      "nom": "Tech & informatique",
      "n": 1
     },
@@ -924,10 +920,6 @@ window.ATTAQUES_DATA["semaine"] = {
     {
      "nom": "N0n",
      "n": 2
-    },
-    {
-     "nom": "thegentlemen",
-     "n": 1
     },
     {
      "nom": "Whitearmor",
@@ -2470,11 +2462,11 @@ window.ATTAQUES_DATA["semaine"] = {
  },
  "threatfox": null,
  "histoire": {
-  "titre": "456 victimes de rançongiciels revendiquées en 7 jours",
+  "titre": "455 victimes de rançongiciels revendiquées en 7 jours",
   "texte": [
-   "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 456 nouvelles victimes sur leurs sites de fuite (+6 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (19 %).",
-   "Les États-Unis restent la cible n°1 avec 188 victimes, et la France arrive 5e avec 13 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
-   "Secteurs les plus visés : services aux entreprises (75) et santé (55).",
+   "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 455 nouvelles victimes sur leurs sites de fuite (+6 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (19 %).",
+   "Les États-Unis restent la cible n°1 avec 188 victimes, et la France arrive 6e avec 12 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
+   "Secteurs les plus visés : services aux entreprises (74) et santé (55).",
    "Côté failles, la CISA a ajouté 37 vulnérabilités activement exploitées à son catalogue (377 depuis janvier). Mitel en concentre 8.",
    "Enfin, au moins 100 cyberattaques ont été confirmées publiquement (presse, communiqués) cette semaine."
   ],
