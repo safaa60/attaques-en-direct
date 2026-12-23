@@ -5,18 +5,18 @@ window.ATTAQUES_DATA["2026-W51"] = {
   "debut": "2026-12-14",
   "fin": "2026-12-20"
  },
- "genere_le": "2026-12-22T12:22:23+00:00",
+ "genere_le": "2026-12-23T11:57:48+00:00",
  "sources": [
   {
    "nom": "CISA KEV",
    "ok": true,
-   "n": 1861,
-   "version": "2026.12.18"
+   "n": 1863,
+   "version": "2026.12.22"
   },
   {
    "nom": "ransomware.live",
    "ok": true,
-   "n": 2445
+   "n": 2493
   },
   {
    "nom": "ransomware.live (presse)",
@@ -31,13 +31,13 @@ window.ATTAQUES_DATA["2026-W51"] = {
   {
    "nom": "IPsum",
    "ok": true,
-   "n": 157130,
-   "maj": "Tue, 22 Dec 2026 03:00:05 +0100"
+   "n": 156132,
+   "maj": "Wed, 23 Dec 2026 03:00:05 +0100"
   }
  ],
  "failles": {
-  "total_catalogue": 1861,
-  "annee": 377,
+  "total_catalogue": 1863,
+  "annee": 379,
   "semaine": 37,
   "semaine_prec": 12,
   "rancon": 0,
@@ -188,7 +188,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
     "ajout": "2026-12-18",
     "echeance": "2027-01-01",
     "rancon": false,
-    "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation."
+    "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation."
    },
    {
     "cve": "CVE-2026-146888",
@@ -800,9 +800,9 @@ window.ATTAQUES_DATA["2026-W51"] = {
     "prec": 2
    },
    {
-    "nom": "Vortex",
+    "nom": "play",
     "n": 9,
-    "prec": 8
+    "prec": 6
    }
   ],
   "nb_groupes": 63,
@@ -2243,203 +2243,178 @@ window.ATTAQUES_DATA["2026-W51"] = {
   ]
  },
  "ip": {
-  "total": 157130,
-  "fiables": 19767,
+  "total": 156132,
+  "fiables": 20484,
   "par_pays": [
    {
     "cc": "US",
-    "n": 8254
+    "n": 8619
    },
    {
     "cc": "CN",
-    "n": 2227
+    "n": 2418
    },
    {
     "cc": "GB",
-    "n": 1525
+    "n": 1476
    },
    {
     "cc": "HK",
-    "n": 851
+    "n": 933
    },
    {
     "cc": "FR",
-    "n": 485
+    "n": 592
    },
    {
     "cc": "KR",
-    "n": 471
+    "n": 482
    },
    {
     "cc": "IN",
-    "n": 455
-   },
-   {
-    "cc": "SG",
-    "n": 322
-   },
-   {
-    "cc": "BR",
-    "n": 297
-   },
-   {
-    "cc": "RU",
-    "n": 288
+    "n": 447
    },
    {
     "cc": "DE",
-    "n": 261
+    "n": 383
    },
    {
-    "cc": "NL",
-    "n": 253
+    "cc": "SG",
+    "n": 327
+   },
+   {
+    "cc": "RU",
+    "n": 290
+   },
+   {
+    "cc": "BR",
+    "n": 282
    },
    {
     "cc": "PT",
-    "n": 230
+    "n": 255
+   },
+   {
+    "cc": "NL",
+    "n": 251
    },
    {
     "cc": "VN",
-    "n": 215
-   },
-   {
-    "cc": "TW",
-    "n": 175
+    "n": 193
    },
    {
     "cc": "MY",
-    "n": 163
+    "n": 169
+   },
+   {
+    "cc": "TW",
+    "n": 167
    },
    {
     "cc": "SE",
-    "n": 149
-   },
-   {
-    "cc": "ID",
-    "n": 126
+    "n": 153
    },
    {
     "cc": "GE",
+    "n": 122
+   },
+   {
+    "cc": "ID",
     "n": 120
    },
    {
     "cc": "UA",
-    "n": 109
+    "n": 110
    },
    {
     "cc": "SC",
-    "n": 88
-   },
-   {
-    "cc": "IE",
-    "n": 75
+    "n": 74
    },
    {
     "cc": "PK",
-    "n": 73
+    "n": 71
    },
    {
     "cc": "BD",
-    "n": 72
-   },
-   {
-    "cc": "AU",
-    "n": 60
-   },
-   {
-    "cc": "MX",
-    "n": 56
-   },
-   {
-    "cc": "IR",
-    "n": 54
-   },
-   {
-    "cc": "IT",
-    "n": 53
-   },
-   {
-    "cc": "AR",
-    "n": 52
+    "n": 68
    },
    {
     "cc": "TH",
-    "n": 51
+    "n": 63
+   },
+   {
+    "cc": "AU",
+    "n": 61
+   },
+   {
+    "cc": "IT",
+    "n": 59
+   },
+   {
+    "cc": "IR",
+    "n": 56
+   },
+   {
+    "cc": "AR",
+    "n": 55
    },
    {
     "cc": "JP",
-    "n": 50
-   },
-   {
-    "cc": "RO",
-    "n": 46
+    "n": 55
    },
    {
     "cc": "IQ",
+    "n": 48
+   },
+   {
+    "cc": "MX",
     "n": 46
    },
    {
     "cc": "BG",
+    "n": 45
+   },
+   {
+    "cc": "RO",
     "n": 44
    },
    {
-    "cc": "TR",
+    "cc": "CO",
+    "n": 43
+   },
+   {
+    "cc": "CA",
+    "n": 41
+   },
+   {
+    "cc": "IL",
     "n": 40
    },
    {
     "cc": "KZ",
-    "n": 39
+    "n": 37
    },
    {
-    "cc": "CO",
-    "n": 38
-   },
-   {
-    "cc": "CA",
-    "n": 36
+    "cc": "TR",
+    "n": 35
    },
    {
     "cc": "PL",
-    "n": 34
+    "n": 30
    },
    {
-    "cc": "ES",
-    "n": 32
+    "cc": "CY",
+    "n": 29
    }
   ],
   "pire": [
    {
-    "ip": "51.159.4.12",
-    "listes": 10,
-    "pays": "FR"
-   },
-   {
-    "ip": "193.32.162.159",
-    "listes": 10,
-    "pays": "GB"
-   },
-   {
-    "ip": "193.47.62.149",
-    "listes": 10,
-    "pays": "GB"
-   },
-   {
-    "ip": "193.47.62.152",
-    "listes": 10,
-    "pays": "GB"
-   },
-   {
-    "ip": "35.210.93.49",
+    "ip": "66.132.159.145",
     "listes": 9,
-    "pays": "US"
+    "pays": null
    },
    {
-    "ip": "69.181.53.193",
-    "listes": 9,
-    "pays": "US"
-   },
-   {
-    "ip": "74.225.156.91",
+    "ip": "66.132.186.186",
     "listes": 9,
     "pays": "US"
    },
@@ -2449,14 +2424,39 @@ window.ATTAQUES_DATA["2026-W51"] = {
     "pays": "BG"
    },
    {
-    "ip": "80.94.95.116",
+    "ip": "85.217.140.0",
     "listes": 9,
-    "pays": "BG"
+    "pays": "NL"
    },
    {
     "ip": "85.217.140.10",
     "listes": 9,
     "pays": "NL"
+   },
+   {
+    "ip": "85.217.140.18",
+    "listes": 9,
+    "pays": "NL"
+   },
+   {
+    "ip": "85.217.149.30",
+    "listes": 9,
+    "pays": "NL"
+   },
+   {
+    "ip": "85.217.149.35",
+    "listes": 9,
+    "pays": "NL"
+   },
+   {
+    "ip": "85.217.149.61",
+    "listes": 9,
+    "pays": "NL"
+   },
+   {
+    "ip": "93.174.95.106",
+    "listes": 9,
+    "pays": "SC"
    }
   ]
  },
@@ -2467,7 +2467,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
    "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 453 nouvelles victimes sur leurs sites de fuite (+5 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (19 %).",
    "Les États-Unis restent la cible n°1 avec 188 victimes, et la France arrive 6e avec 12 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
    "Secteurs les plus visés : services aux entreprises (74) et santé (55).",
-   "Côté failles, la CISA a ajouté 37 vulnérabilités activement exploitées à son catalogue (377 depuis janvier). Mitel en concentre 8.",
+   "Côté failles, la CISA a ajouté 37 vulnérabilités activement exploitées à son catalogue (379 depuis janvier). Mitel en concentre 8.",
    "Enfin, au moins 100 cyberattaques ont été confirmées publiquement (presse, communiqués) cette semaine."
   ],
   "auto": true
