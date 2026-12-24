@@ -5,18 +5,18 @@ window.ATTAQUES_DATA["semaine"] = {
   "debut": "2026-12-14",
   "fin": "2026-12-20"
  },
- "genere_le": "2026-12-23T11:57:48+00:00",
+ "genere_le": "2026-12-24T12:04:13+00:00",
  "sources": [
   {
    "nom": "CISA KEV",
    "ok": true,
-   "n": 1863,
-   "version": "2026.12.22"
+   "n": 1867,
+   "version": "2026.12.23"
   },
   {
    "nom": "ransomware.live",
    "ok": true,
-   "n": 2493
+   "n": 2545
   },
   {
    "nom": "ransomware.live (presse)",
@@ -31,13 +31,13 @@ window.ATTAQUES_DATA["semaine"] = {
   {
    "nom": "IPsum",
    "ok": true,
-   "n": 156132,
-   "maj": "Wed, 23 Dec 2026 03:00:05 +0100"
+   "n": 150285,
+   "maj": "Thu, 24 Dec 2026 03:00:05 +0100"
   }
  ],
  "failles": {
-  "total_catalogue": 1863,
-  "annee": 379,
+  "total_catalogue": 1867,
+  "annee": 383,
   "semaine": 37,
   "semaine_prec": 12,
   "rancon": 0,
@@ -513,9 +513,9 @@ window.ATTAQUES_DATA["semaine"] = {
   ]
  },
  "rancon": {
-  "semaine": 453,
+  "semaine": 433,
   "semaine_prec": 430,
-  "sans_pays": 59,
+  "sans_pays": 57,
   "par_jour": [
    {
     "date": "2026-12-14",
@@ -527,7 +527,7 @@ window.ATTAQUES_DATA["semaine"] = {
    },
    {
     "date": "2026-12-16",
-    "n": 158
+    "n": 138
    },
    {
     "date": "2026-12-17",
@@ -549,7 +549,7 @@ window.ATTAQUES_DATA["semaine"] = {
   "par_pays": [
    {
     "cc": "US",
-    "n": 188
+    "n": 172
    },
    {
     "cc": "GB",
@@ -561,7 +561,7 @@ window.ATTAQUES_DATA["semaine"] = {
    },
    {
     "cc": "CA",
-    "n": 15
+    "n": 14
    },
    {
     "cc": "BR",
@@ -660,10 +660,6 @@ window.ATTAQUES_DATA["semaine"] = {
     "n": 2
    },
    {
-    "cc": "PT",
-    "n": 2
-   },
-   {
     "cc": "JO",
     "n": 2
    },
@@ -708,6 +704,10 @@ window.ATTAQUES_DATA["semaine"] = {
     "n": 1
    },
    {
+    "cc": "PT",
+    "n": 1
+   },
+   {
     "cc": "RW",
     "n": 1
    },
@@ -735,14 +735,14 @@ window.ATTAQUES_DATA["semaine"] = {
     "prec": 22
    },
    {
-    "nom": "N0n",
-    "n": 48,
-    "prec": 70
-   },
-   {
     "nom": "thegentlemen",
     "n": 30,
     "prec": 44
+   },
+   {
+    "nom": "N0n",
+    "n": 28,
+    "prec": 70
    },
    {
     "nom": "BrainCipher",
@@ -831,16 +831,16 @@ window.ATTAQUES_DATA["semaine"] = {
     "n": 74
    },
    {
-    "nom": "Non précisé",
-    "n": 66
-   },
-   {
     "nom": "Santé",
     "n": 55
    },
    {
     "nom": "Tech & informatique",
     "n": 52
+   },
+   {
+    "nom": "Non précisé",
+    "n": 46
    },
    {
     "nom": "Commerce",
@@ -2243,108 +2243,104 @@ window.ATTAQUES_DATA["semaine"] = {
   ]
  },
  "ip": {
-  "total": 156132,
-  "fiables": 20484,
+  "total": 150285,
+  "fiables": 20857,
   "par_pays": [
    {
     "cc": "US",
-    "n": 8619
+    "n": 8567
    },
    {
     "cc": "CN",
-    "n": 2418
+    "n": 2470
    },
    {
     "cc": "GB",
-    "n": 1476
+    "n": 1751
    },
    {
     "cc": "HK",
-    "n": 933
+    "n": 920
    },
    {
     "cc": "FR",
-    "n": 592
+    "n": 704
    },
    {
     "cc": "KR",
-    "n": 482
+    "n": 537
    },
    {
     "cc": "IN",
-    "n": 447
+    "n": 452
    },
    {
     "cc": "DE",
-    "n": 383
-   },
-   {
-    "cc": "SG",
-    "n": 327
+    "n": 380
    },
    {
     "cc": "RU",
-    "n": 290
+    "n": 323
+   },
+   {
+    "cc": "SG",
+    "n": 292
    },
    {
     "cc": "BR",
-    "n": 282
-   },
-   {
-    "cc": "PT",
-    "n": 255
+    "n": 280
    },
    {
     "cc": "NL",
-    "n": 251
+    "n": 246
    },
    {
     "cc": "VN",
-    "n": 193
+    "n": 188
    },
    {
-    "cc": "MY",
-    "n": 169
+    "cc": "PT",
+    "n": 188
    },
    {
     "cc": "TW",
-    "n": 167
+    "n": 164
+   },
+   {
+    "cc": "MY",
+    "n": 147
    },
    {
     "cc": "SE",
-    "n": 153
-   },
-   {
-    "cc": "GE",
-    "n": 122
+    "n": 133
    },
    {
     "cc": "ID",
-    "n": 120
+    "n": 118
    },
    {
     "cc": "UA",
-    "n": 110
+    "n": 116
    },
    {
-    "cc": "SC",
-    "n": 74
-   },
-   {
-    "cc": "PK",
-    "n": 71
-   },
-   {
-    "cc": "BD",
-    "n": 68
-   },
-   {
-    "cc": "TH",
-    "n": 63
+    "cc": "GE",
+    "n": 102
    },
    {
     "cc": "AU",
-    "n": 61
+    "n": 99
+   },
+   {
+    "cc": "PK",
+    "n": 81
+   },
+   {
+    "cc": "SC",
+    "n": 66
+   },
+   {
+    "cc": "BD",
+    "n": 65
    },
    {
     "cc": "IT",
@@ -2352,38 +2348,50 @@ window.ATTAQUES_DATA["semaine"] = {
    },
    {
     "cc": "IR",
-    "n": 56
-   },
-   {
-    "cc": "AR",
-    "n": 55
+    "n": 58
    },
    {
     "cc": "JP",
-    "n": 55
+    "n": 53
+   },
+   {
+    "cc": "TH",
+    "n": 52
+   },
+   {
+    "cc": "AR",
+    "n": 52
+   },
+   {
+    "cc": "KZ",
+    "n": 51
    },
    {
     "cc": "IQ",
-    "n": 48
-   },
-   {
-    "cc": "MX",
-    "n": 46
+    "n": 47
    },
    {
     "cc": "BG",
-    "n": 45
-   },
-   {
-    "cc": "RO",
-    "n": 44
-   },
-   {
-    "cc": "CO",
-    "n": 43
+    "n": 46
    },
    {
     "cc": "CA",
+    "n": 43
+   },
+   {
+    "cc": "MX",
+    "n": 43
+   },
+   {
+    "cc": "RO",
+    "n": 42
+   },
+   {
+    "cc": "CO",
+    "n": 41
+   },
+   {
+    "cc": "TR",
     "n": 41
    },
    {
@@ -2391,25 +2399,27 @@ window.ATTAQUES_DATA["semaine"] = {
     "n": 40
    },
    {
-    "cc": "KZ",
-    "n": 37
-   },
-   {
-    "cc": "TR",
-    "n": 35
+    "cc": "ES",
+    "n": 38
    },
    {
     "cc": "PL",
-    "n": 30
-   },
-   {
-    "cc": "CY",
-    "n": 29
+    "n": 35
    }
   ],
   "pire": [
    {
-    "ip": "66.132.159.145",
+    "ip": "193.47.62.149",
+    "listes": 11,
+    "pays": "GB"
+   },
+   {
+    "ip": "193.47.62.152",
+    "listes": 10,
+    "pays": "GB"
+   },
+   {
+    "ip": "66.132.159.166",
     "listes": 9,
     "pays": null
    },
@@ -2419,27 +2429,22 @@ window.ATTAQUES_DATA["semaine"] = {
     "pays": "US"
    },
    {
-    "ip": "80.94.95.115",
+    "ip": "66.132.195.88",
     "listes": 9,
-    "pays": "BG"
+    "pays": "US"
    },
    {
-    "ip": "85.217.140.0",
+    "ip": "66.132.195.92",
     "listes": 9,
-    "pays": "NL"
+    "pays": "US"
    },
    {
-    "ip": "85.217.140.10",
+    "ip": "71.6.199.23",
     "listes": 9,
-    "pays": "NL"
+    "pays": "US"
    },
    {
-    "ip": "85.217.140.18",
-    "listes": 9,
-    "pays": "NL"
-   },
-   {
-    "ip": "85.217.149.30",
+    "ip": "85.217.140.36",
     "listes": 9,
     "pays": "NL"
    },
@@ -2449,25 +2454,20 @@ window.ATTAQUES_DATA["semaine"] = {
     "pays": "NL"
    },
    {
-    "ip": "85.217.149.61",
+    "ip": "93.123.109.181",
     "listes": 9,
-    "pays": "NL"
-   },
-   {
-    "ip": "93.174.95.106",
-    "listes": 9,
-    "pays": "SC"
+    "pays": "GB"
    }
   ]
  },
  "threatfox": null,
  "histoire": {
-  "titre": "453 victimes de rançongiciels revendiquées en 7 jours",
+  "titre": "433 victimes de rançongiciels revendiquées en 7 jours",
   "texte": [
-   "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 453 nouvelles victimes sur leurs sites de fuite (+5 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (19 %).",
-   "Les États-Unis restent la cible n°1 avec 188 victimes, et la France arrive 6e avec 12 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
+   "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 433 nouvelles victimes sur leurs sites de fuite (+1 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (20 %).",
+   "Les États-Unis restent la cible n°1 avec 172 victimes, et la France arrive 6e avec 12 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
    "Secteurs les plus visés : services aux entreprises (74) et santé (55).",
-   "Côté failles, la CISA a ajouté 37 vulnérabilités activement exploitées à son catalogue (379 depuis janvier). Mitel en concentre 8.",
+   "Côté failles, la CISA a ajouté 37 vulnérabilités activement exploitées à son catalogue (383 depuis janvier). Mitel en concentre 8.",
    "Enfin, au moins 100 cyberattaques ont été confirmées publiquement (presse, communiqués) cette semaine."
   ],
   "auto": true
