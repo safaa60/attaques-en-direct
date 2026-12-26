@@ -5,7 +5,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
   "debut": "2026-12-14",
   "fin": "2026-12-20"
  },
- "genere_le": "2026-12-25T11:54:40+00:00",
+ "genere_le": "2026-12-26T11:24:32+00:00",
  "sources": [
   {
    "nom": "CISA KEV",
@@ -16,7 +16,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
   {
    "nom": "ransomware.live",
    "ok": true,
-   "n": 2576
+   "n": 2659
   },
   {
    "nom": "ransomware.live (presse)",
@@ -31,8 +31,8 @@ window.ATTAQUES_DATA["2026-W51"] = {
   {
    "nom": "IPsum",
    "ok": true,
-   "n": 149931,
-   "maj": "Fri, 25 Dec 2026 03:00:05 +0100"
+   "n": 152564,
+   "maj": "Sat, 26 Dec 2026 03:00:04 +0100"
   }
  ],
  "failles": {
@@ -513,7 +513,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
   ]
  },
  "rancon": {
-  "semaine": 433,
+  "semaine": 431,
   "semaine_prec": 430,
   "sans_pays": 57,
   "par_jour": [
@@ -527,11 +527,11 @@ window.ATTAQUES_DATA["2026-W51"] = {
    },
    {
     "date": "2026-12-16",
-    "n": 138
+    "n": 137
    },
    {
     "date": "2026-12-17",
-    "n": 95
+    "n": 94
    },
    {
     "date": "2026-12-18",
@@ -569,7 +569,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
    },
    {
     "cc": "FR",
-    "n": 12
+    "n": 11
    },
    {
     "cc": "AU",
@@ -588,11 +588,11 @@ window.ATTAQUES_DATA["2026-W51"] = {
     "n": 8
    },
    {
-    "cc": "DE",
-    "n": 8
+    "cc": "KR",
+    "n": 7
    },
    {
-    "cc": "KR",
+    "cc": "DE",
     "n": 7
    },
    {
@@ -741,7 +741,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
    },
    {
     "nom": "N0n",
-    "n": 28,
+    "n": 27,
     "prec": 70
    },
    {
@@ -800,9 +800,9 @@ window.ATTAQUES_DATA["2026-W51"] = {
     "prec": 2
    },
    {
-    "nom": "play",
+    "nom": "Vortex",
     "n": 9,
-    "prec": 6
+    "prec": 8
    }
   ],
   "nb_groupes": 63,
@@ -840,7 +840,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
    },
    {
     "nom": "Non précisé",
-    "n": 46
+    "n": 44
    },
    {
     "nom": "Commerce",
@@ -876,7 +876,7 @@ window.ATTAQUES_DATA["2026-W51"] = {
    }
   ],
   "france": {
-   "n": 12,
+   "n": 11,
    "prec": 4,
    "secteurs": [
     {
@@ -892,15 +892,15 @@ window.ATTAQUES_DATA["2026-W51"] = {
      "n": 2
     },
     {
-     "nom": "Non précisé",
-     "n": 2
-    },
-    {
      "nom": "Autre",
      "n": 1
     },
     {
      "nom": "Tech & informatique",
+     "n": 1
+    },
+    {
+     "nom": "Non précisé",
      "n": 1
     },
     {
@@ -918,10 +918,6 @@ window.ATTAQUES_DATA["2026-W51"] = {
      "n": 2
     },
     {
-     "nom": "N0n",
-     "n": 2
-    },
-    {
      "nom": "Whitearmor",
      "n": 1
     },
@@ -931,6 +927,10 @@ window.ATTAQUES_DATA["2026-W51"] = {
     },
     {
      "nom": "takahashi",
+     "n": 1
+    },
+    {
+     "nom": "N0n",
      "n": 1
     },
     {
@@ -2243,116 +2243,120 @@ window.ATTAQUES_DATA["2026-W51"] = {
   ]
  },
  "ip": {
-  "total": 149931,
-  "fiables": 20013,
+  "total": 152564,
+  "fiables": 20313,
   "par_pays": [
    {
     "cc": "US",
-    "n": 8011
+    "n": 7882
    },
    {
     "cc": "CN",
-    "n": 2518
+    "n": 2735
    },
    {
     "cc": "GB",
-    "n": 1772
+    "n": 1791
    },
    {
     "cc": "FR",
-    "n": 865
+    "n": 1024
    },
    {
     "cc": "HK",
-    "n": 818
+    "n": 892
    },
    {
     "cc": "KR",
-    "n": 475
+    "n": 466
    },
    {
     "cc": "IN",
-    "n": 417
+    "n": 409
    },
    {
     "cc": "DE",
-    "n": 361
+    "n": 385
    },
    {
     "cc": "RU",
-    "n": 315
+    "n": 294
    },
    {
     "cc": "BR",
-    "n": 261
-   },
-   {
-    "cc": "SG",
-    "n": 254
+    "n": 263
    },
    {
     "cc": "NL",
-    "n": 241
+    "n": 246
    },
    {
     "cc": "PT",
-    "n": 236
+    "n": 226
+   },
+   {
+    "cc": "SG",
+    "n": 201
    },
    {
     "cc": "VN",
-    "n": 179
+    "n": 189
    },
    {
     "cc": "TW",
-    "n": 151
-   },
-   {
-    "cc": "SE",
-    "n": 139
+    "n": 144
    },
    {
     "cc": "MY",
-    "n": 123
+    "n": 141
+   },
+   {
+    "cc": "SE",
+    "n": 135
    },
    {
     "cc": "UA",
-    "n": 112
+    "n": 118
    },
    {
     "cc": "ID",
-    "n": 111
-   },
-   {
-    "cc": "GE",
-    "n": 99
+    "n": 108
    },
    {
     "cc": "AU",
-    "n": 84
+    "n": 108
    },
    {
     "cc": "SC",
-    "n": 78
+    "n": 100
+   },
+   {
+    "cc": "GE",
+    "n": 100
    },
    {
     "cc": "PK",
-    "n": 73
+    "n": 70
    },
    {
     "cc": "BD",
-    "n": 66
+    "n": 62
    },
    {
-    "cc": "IR",
-    "n": 56
+    "cc": "BG",
+    "n": 51
    },
    {
     "cc": "TH",
-    "n": 54
+    "n": 51
    },
    {
     "cc": "AR",
-    "n": 53
+    "n": 51
+   },
+   {
+    "cc": "IR",
+    "n": 50
    },
    {
     "cc": "JP",
@@ -2360,66 +2364,57 @@ window.ATTAQUES_DATA["2026-W51"] = {
    },
    {
     "cc": "IT",
-    "n": 50
+    "n": 47
    },
    {
-    "cc": "BG",
+    "cc": "RO",
     "n": 46
    },
    {
     "cc": "KZ",
-    "n": 43
-   },
-   {
-    "cc": "IQ",
-    "n": 42
-   },
-   {
-    "cc": "MX",
-    "n": 38
-   },
-   {
-    "cc": "IL",
-    "n": 38
+    "n": 41
    },
    {
     "cc": "CA",
-    "n": 35
+    "n": 40
+   },
+   {
+    "cc": "IL",
+    "n": 39
    },
    {
     "cc": "CO",
+    "n": 37
+   },
+   {
+    "cc": "IQ",
+    "n": 36
+   },
+   {
+    "cc": "MX",
     "n": 35
    },
    {
-    "cc": "RO",
-    "n": 30
-   },
-   {
-    "cc": "PL",
-    "n": 30
+    "cc": "TR",
+    "n": 31
    },
    {
     "cc": "PA",
-    "n": 27
+    "n": 31
    },
    {
-    "cc": "TR",
-    "n": 27
+    "cc": "PL",
+    "n": 31
    }
   ],
   "pire": [
    {
-    "ip": "193.47.62.149",
-    "listes": 11,
-    "pays": "GB"
-   },
-   {
-    "ip": "66.132.172.207",
+    "ip": "85.217.140.26",
     "listes": 10,
-    "pays": "US"
+    "pays": "NL"
    },
    {
-    "ip": "193.47.62.152",
+    "ip": "193.47.62.149",
     "listes": 10,
     "pays": "GB"
    },
@@ -2429,43 +2424,48 @@ window.ATTAQUES_DATA["2026-W51"] = {
     "pays": "GB"
    },
    {
-    "ip": "64.62.197.32",
+    "ip": "64.62.197.77",
     "listes": 9,
     "pays": "US"
    },
    {
-    "ip": "64.62.197.62",
+    "ip": "66.132.172.207",
     "listes": 9,
     "pays": "US"
    },
    {
-    "ip": "66.132.172.132",
+    "ip": "85.217.140.36",
     "listes": 9,
-    "pays": "US"
+    "pays": "NL"
    },
    {
-    "ip": "66.132.172.134",
+    "ip": "193.32.162.159",
     "listes": 9,
-    "pays": "US"
+    "pays": "GB"
    },
    {
-    "ip": "66.132.195.92",
+    "ip": "193.47.62.152",
     "listes": 9,
-    "pays": "US"
+    "pays": "GB"
    },
    {
-    "ip": "66.132.195.96",
-    "listes": 9,
-    "pays": "US"
+    "ip": "2.26.145.136",
+    "listes": 8,
+    "pays": "FR"
+   },
+   {
+    "ip": "2.57.121.25",
+    "listes": 8,
+    "pays": "GB"
    }
   ]
  },
  "threatfox": null,
  "histoire": {
-  "titre": "433 victimes de rançongiciels revendiquées en 7 jours",
+  "titre": "431 victimes de rançongiciels revendiquées en 7 jours",
   "texte": [
-   "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 433 nouvelles victimes sur leurs sites de fuite (+1 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (20 %).",
-   "Les États-Unis restent la cible n°1 avec 172 victimes, et la France arrive 6e avec 12 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
+   "Entre le 14 décembre et le 20 décembre, 63 groupes de rançongiciels ont publié 431 nouvelles victimes sur leurs sites de fuite (+0 % par rapport à la semaine d'avant). Le plus actif, 2027 Dataleaks, en revendique 86 à lui seul (20 %).",
+   "Les États-Unis restent la cible n°1 avec 172 victimes, et la France arrive 6e avec 11 organisations touchées (contre 4 la semaine d'avant). En France, les secteurs touchés : commerce, industrie, finance & assurance.",
    "Secteurs les plus visés : services aux entreprises (74) et santé (55).",
    "Côté failles, la CISA a ajouté 37 vulnérabilités activement exploitées à son catalogue (383 depuis janvier). Mitel en concentre 8.",
    "Enfin, au moins 100 cyberattaques ont été confirmées publiquement (presse, communiqués) cette semaine."
